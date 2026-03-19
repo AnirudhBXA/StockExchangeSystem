@@ -1,0 +1,444 @@
+/* src/pages/TradePage.css */
+
+.trade-page {
+    min-height: 100vh;
+    padding: 32px;
+    background:
+      radial-gradient(circle at top left, rgba(37, 99, 235, 0.08), transparent 30%),
+      linear-gradient(to bottom right, #eef3f9, #f8fbff);
+  }
+  
+  .trade-page-content {
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+  
+  .trade-page-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  
+  .trade-page-content h1 {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+  }
+  
+  .back-btn {
+    border: 1px solid #dbe3ee;
+    background: rgba(255, 255, 255, 0.9);
+    color: #0f172a;
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+  }
+  
+  .back-btn:hover {
+    background: #ffffff;
+    transform: translateY(-1px);
+  }
+  
+  .trade-selector-card,
+  .trade-card,
+  .trade-empty-state {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #e7edf5;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    backdrop-filter: blur(8px);
+  }
+  
+  .trade-selector-card {
+    margin-bottom: 24px;
+  }
+  
+  .trade-selector-card h2 {
+    margin: 0 0 18px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #111827;
+  }
+  
+  .trade-selector-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  
+  .stock-select,
+  .form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid #d1d9e6;
+    font-size: 15px;
+    color: #0f172a;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .stock-select:focus,
+  .form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  }
+  
+  .trade-empty-state {
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .trade-layout {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 24px;
+    align-items: start;
+  }
+  
+  /* Stock details panel */
+  .stock-details-card {
+    padding: 28px;
+  }
+  
+  .stock-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #edf2f7;
+  }
+  
+  .stock-hero-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .stock-symbol-badge {
+    min-width: 74px;
+    height: 74px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.25);
+  }
+  
+  .stock-hero-left h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 800;
+    color: #0f172a;
+  }
+  
+  .stock-subtitle {
+    margin: 8px 0 0;
+    font-size: 15px;
+    color: #64748b;
+    font-weight: 500;
+  }
+  
+  .stock-hero-right {
+    text-align: right;
+  }
+  
+  .stock-hero-right h3 {
+    margin: 0;
+    font-size: 38px;
+    line-height: 1.1;
+    color: #0f172a;
+    font-weight: 800;
+  }
+  
+  .price-chip {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 800;
+  }
+  
+  .positive-chip {
+    background: rgba(22, 163, 74, 0.12);
+    color: #15803d;
+  }
+  
+  .negative-chip {
+    background: rgba(220, 38, 38, 0.12);
+    color: #b91c1c;
+  }
+  
+  .stock-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  .stat-box {
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #e6edf5;
+    background: linear-gradient(180deg, #fbfdff, #f8fbff);
+  }
+  
+  .stat-box span {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 700;
+  }
+  
+  .stat-box strong {
+    font-size: 22px;
+    color: #111827;
+    font-weight: 800;
+  }
+  
+  /* Order form panel */
+  .order-card {
+    padding: 28px;
+  }
+  
+  .order-card-header {
+    margin-bottom: 22px;
+  }
+  
+  .order-card-header h2 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f172a;
+  }
+  
+  .order-card-header p {
+    margin: 0;
+    font-size: 15px;
+    color: #64748b;
+    font-weight: 500;
+  }
+  
+  .order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+  
+  .section-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .section-label {
+    font-size: 14px;
+    font-weight: 800;
+    color: #334155;
+  }
+  
+  .segmented-control {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .segment-btn {
+    border: 1px solid #d7dfeb;
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 15px 18px;
+    font-size: 15px;
+    font-weight: 800;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .segment-btn:hover {
+    transform: translateY(-1px);
+    background: #f1f5f9;
+  }
+  
+  .segment-btn.selected {
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.15);
+  }
+  
+  .buy-selected {
+    background: linear-gradient(135deg, #16a34a, #15803d);
+  }
+  
+  .sell-selected {
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+  }
+  
+  .neutral-selected {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  }
+  
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .form-group label {
+    font-size: 14px;
+    font-weight: 800;
+    color: #334155;
+  }
+  
+  .order-summary-card {
+    border: 1px solid #e7edf5;
+    background: linear-gradient(180deg, #fbfdff, #f6faff);
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  
+  .summary-row span {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  
+  .summary-row strong {
+    color: #111827;
+    font-size: 15px;
+    font-weight: 800;
+  }
+  
+  .success-message,
+  .error-message {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  
+  .success-message {
+    background: rgba(22, 163, 74, 0.1);
+    color: #15803d;
+    border: 1px solid rgba(22, 163, 74, 0.18);
+  }
+  
+  .error-message {
+    background: rgba(220, 38, 38, 0.08);
+    color: #b91c1c;
+    border: 1px solid rgba(220, 38, 38, 0.18);
+  }
+  
+  .place-order-btn {
+    border: none;
+    color: white;
+    border-radius: 16px;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .place-order-btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.96;
+  }
+  
+  .place-order-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .buy-submit {
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    box-shadow: 0 14px 28px rgba(22, 163, 74, 0.24);
+  }
+  
+  .sell-submit {
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    box-shadow: 0 14px 28px rgba(220, 38, 38, 0.22);
+  }
+  
+  .positive {
+    color: #15803d;
+  }
+  
+  .negative {
+    color: #b91c1c;
+  }
+  
+  @media (max-width: 900px) {
+    .trade-page {
+      padding: 20px;
+    }
+  
+    .trade-page-topbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .trade-selector-controls {
+      grid-template-columns: 1fr;
+    }
+  
+    .trade-layout {
+      grid-template-columns: 1fr;
+    }
+  
+    .stock-hero {
+      flex-direction: column;
+    }
+  
+    .stock-hero-right {
+      text-align: left;
+    }
+  
+    .trade-page-content h1 {
+      font-size: 30px;
+    }
+  
+    .stock-hero-left h2 {
+      font-size: 24px;
+    }
+  
+    .stock-hero-right h3 {
+      font-size: 30px;
+    }
+  }
